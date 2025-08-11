@@ -51,6 +51,35 @@ El dashboard contiene:
 - **Mapa geográfico** de ventas.
 
 ---
+
+## 📈 Insights Obtenidos
+
+### 🌍 A nivel países:
+- **Italia** lidera las ventas con más de **5M**, mostrando un mercado muy sólido.
+- **México** y **Brasil** siguen como segundo y tercer mercado, con ventas cercanas a los **4M**.
+- **Argentina** se encuentra al final del ranking con menos de **2M**, indicando potencial de crecimiento con estrategias de marketing.
+- La **distribución geográfica es amplia**, lo que demuestra un e-commerce globalizado con penetración en Europa, América y parte de Asia.
+
+### 🛒 A nivel categorías:
+- **Home & Kitchen** domina las ventas con más de **$3.3M**, reflejando gran interés en artículos para el hogar.
+- **Electronics** y **Sports** mantienen posiciones sólidas, pero con margen para expansión.
+- Categorías como **Books** o **Toys** muestran menor facturación, lo que podría representar nichos a potenciar.
+
+### 💳 Métricas operativas:
+- **Ticket promedio** estable, lo que indica precios consistentes a lo largo del año.
+- Estacionalidad marcada: picos de ventas en ciertos meses que podrían corresponder a campañas o eventos especiales.
+- Crecimiento constante de órdenes, lo que sugiere retención de clientes y adquisición de nuevos.
+
+---
+
+## 📌 Conclusiones
+- **Italia y México** deberían ser prioridad para campañas de fidelización, mientras que **Argentina y Perú** requieren estrategias de captación.
+- **Home & Kitchen** es la categoría más rentable y merece mantener la inversión en promoción.
+- La infraestructura del pipeline permite **escalar fácilmente** para incorporar datos reales en el futuro.
+- La combinación de **PySpark + S3 + Athena + Tableau** ofrece un ecosistema potente y de bajo costo para análisis de datos en empresas.
+
+---
+
 ## 👨‍💻 Autor
 
 **Octavio Alvarez**  
